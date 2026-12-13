@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi there, I'm Xelem 👋
+# Hi there, I'm Anselm 👋
 
-### Fullstack Software Engineer | Health Informatics Specialist
+### Health Interoperability Engineer | FHIR · openEHR · Terminology | Pharmacist
 
 <p>
   <i>Bridging the gap between Technology and Healthcare with FHIR & Interoperability standards.</i>
@@ -26,10 +26,23 @@
 
 <h4 align="center">Health Informatics & Interoperability</h4>
 <p align="center">
-  <img src="https://img.shields.io/badge/HL7_FHIR-fire?style=flat-square&color=orange&logo=fire&logoColor=white" alt="FHIR" />
-  <img src="https://img.shields.io/badge/OpenEHR-clinical-blue?style=flat-square&logo=medical&logoColor=white" alt="openEHR" />
-  <img src="https://img.shields.io/badge/Interoperability-Standards-green?style=flat-square" alt="Interoperability" />
+  <img src="https://img.shields.io/badge/HL7_FHIR_R4-orange?style=flat-square&logo=fire&logoColor=white" alt="HL7 FHIR R4" />
+  <img src="https://img.shields.io/badge/FHIR_Profiles-orange?style=flat-square" alt="FHIR Profiles" />
+  <img src="https://img.shields.io/badge/SMART_on_FHIR-orange?style=flat-square" alt="SMART on FHIR" />
+  <img src="https://img.shields.io/badge/Medplum-orange?style=flat-square" alt="Medplum" />
+  <img src="https://img.shields.io/badge/HAPI_FHIR-orange?style=flat-square" alt="HAPI FHIR" />
   <img src="https://img.shields.io/badge/Inferno-Testing-red?style=flat-square" alt="Inferno" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/openEHR-blue?style=flat-square" alt="openEHR" />
+  <img src="https://img.shields.io/badge/Archetypes-blue?style=flat-square" alt="Archetypes" />
+  <img src="https://img.shields.io/badge/Templates-blue?style=flat-square" alt="Templates" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SNOMED_CT-green?style=flat-square" alt="SNOMED CT" />
+  <img src="https://img.shields.io/badge/LOINC-green?style=flat-square" alt="LOINC" />
+  <img src="https://img.shields.io/badge/RxNorm-green?style=flat-square" alt="RxNorm" />
+  <img src="https://img.shields.io/badge/ICD-green?style=flat-square" alt="ICD" />
 </p>
 
 <table border="0" align="center">
@@ -61,9 +74,10 @@
 
 <br/>
 
-### 🔭 Current Focus
-- Building **SMART on FHIR** applications for clinical decision support.
-- Contributing to open-source health interoperability standards.
-- Writing articles about digital health on [Hashnode](https://hashnode.com/@xelem).
+### 🤝 Let's Connect
+<p>
+  Working on health interoperability, FHIR or openEHR? I'd love to hear from you.<br/>
+  <b><a href="https://linkedin.com/in/xelem">Say hi on LinkedIn</a></b> 👋
+</p>
 
 </div>
